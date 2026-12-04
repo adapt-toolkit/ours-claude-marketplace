@@ -13,7 +13,7 @@ test('marketplace pins the published ours npm plugin', () => {
   assert.deepEqual(value.plugins[0].source, {
     source: 'npm',
     package: '@ours.network/claude-code',
-    version: '0.17.0',
+    version: '2.0.9',
   });
   assert.match(value.plugins[0].source.version, /^\d+\.\d+\.\d+$/, 'marketplace packages must use an exact published version');
 });
